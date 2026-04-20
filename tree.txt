@@ -1,0 +1,57 @@
+Abby_Protocol_UI/
+├── ORB_X/                           # PySide6 desktop shell — UCM Core-4 cognition engine
+│   ├── main.py                      # qasync entrypoint
+│   ├── orb_gui.py                   # UI shell — dashboard, query panel, log console
+│   ├── orb_main.py                  # CALI cognition, doctrine, vaults, workers/forges
+│   ├── ucm_bridge.py                # Cognitive bridge — Core-4 traversal, worker dispatch
+│   ├── space_field.py               # 3D manifold, convergence geometry, integrity overlay
+│   ├── system_maintenance.py        # Maintenance SKG + DoctrineAuditor (delegates to DALS)
+│   ├── security_audit.py            # Security Integrity Guardian
+│   ├── ecm_contract.json            # Runtime stability tests
+│   ├── requirements.txt
+│   ├── scripts/
+│   │   ├── stress_test.py
+│   │   ├── stress_test_high_tension.py
+│   │   └── doctrine_verify.py
+│   └── README.md
+├── backend/
+│   ├── core/
+│   │   ├── __init__.py
+│   │   ├── legacy_engine.py         # BryanSKME — substrate + Claude answering as Bryan
+│   │   └── substrate_client.py      # Stub: Cochlear 3.0 / Vault (future)
+│   ├── memory_skg/
+│   │   └── bryan_graph.json         # 25 nodes: timeline, letters, family, strength, comfort, marked
+│   ├── seed_vault/
+│   │   ├── biography/
+│   │   │   └── personality_profile.json
+│   │   ├── values/
+│   │   │   └── core_values.json     # 7 core values with triggers
+│   │   └── voice_corpus/
+│   │       └── voice_manifest.json  # 5 track stubs (real files: future)
+│   ├── audio_cache/                 # Generated audio (gitignored)
+│   ├── vault/                       # Encrypted audit log (future)
+│   ├── main.py                      # FastAPI — port 8001, BryanSKME-backed endpoints
+│   ├── requirements.txt
+│   └── venv/
+├── frontend/
+│   ├── src/
+│   │   ├── App.jsx                  # Single-file React UI — wired to SKME API
+│   │   └── main.jsx
+│   ├── index.html
+│   ├── package.json
+│   └── vite.config.js               # Proxy: /api → localhost:8001
+├── README.md
+└── tree.txt
+
+SUBSTRATE (R:/substrate/spruk_legacy_orb/) — optional, connected at runtime:
+  seed_vault/         Bryan's real identity data (replaces local seed_vault/ when present)
+  memory_graph/       4,418 recorded memory nodes (replaces local bryan_graph.json SKG queries)
+  abby_protocol/      AskDadProtocol + ComfortEngine
+  ORB priority rank:  2 (rank 1 = Desktop Orb, Bryan's primary assistant)
+
+API SURFACE (backend/main.py):
+  POST /api/abby/ask          BryanSKME answers as Bryan (Claude Sonnet 4.6)
+  GET  /api/timeline          Milestone nodes from local SKG
+  GET  /api/hear-dad/tracks   Voice manifest tracks
+  GET  /api/content/{cat}     letters | family | strength | comfort | marked
+  GET  /api/presence/status   Engine health + substrate connection state

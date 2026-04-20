@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "persona": "bryan_anthony_spruk",
+  "recordings": [
+    {
+      "id": "r1",
+      "title": "On being strong",
+      "duration": "4:12",
+      "date": "March 2026",
+      "file_path": null,
+      "transcript": null,
+      "relevance": 0.0
+    },
+    {
+      "id": "r2",
+      "title": "The Butch story",
+      "duration": "8:47",
+      "date": "February 2026",
+      "file_path": null,
+      "transcript": null,
+      "relevance": 0.0
+    },
+    {
+      "id": "r3",
+      "title": "Happy Toes — read aloud",
+      "duration": "12:30",
+      "date": "2022",
+      "file_path": null,
+      "transcript": null,
+      "relevance": 0.0
+    },
+    {
+      "id": "r4",
+      "title": "For when you're heartbroken",
+      "duration": "6:05",
+      "date": "March 2026",
+      "file_path": null,
+      "transcript": null,
+      "relevance": 0.0
+    },
+    {
+      "id": "r5",
+      "title": "What I want you to know about men",
+      "duration": "9:18",
+      "date": "April 2026",
+      "file_path": null,
+      "transcript": null,
+      "relevance": 0.0
+    }
+  ]
+}
